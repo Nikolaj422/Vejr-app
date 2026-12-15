@@ -1,7 +1,7 @@
 import pandas as pd
 import requests
 
-# vi indsætter API-adressen og henter live data
+# vi indsætter API-adressen og henter data
 AIR_QUALITY_URL = "https://air-quality-api.open-meteo.com/v1/air-quality"
 HOURLY = ["carbon_dioxide", "european_aqi", "nitrogen_dioxide", "pm10", "pm2_5"]
 
