@@ -10,7 +10,7 @@ def root() -> None:
     with ui.left_drawer():
         ui.link("I dag", "/")
         ui.link("Historik", "/historik")
-        # her vises den side som passer til adressen histrorik
+        # her vises den side som passer til adressen
     ui.sub_pages({"/": forecast_view, "/historik": history_view}).classes("w-full")
 
 
