@@ -79,7 +79,7 @@ def fetch_air_quality(
     if not data.get("hourly", {}).get("time"):
         raise ValueError("Svaret fra Open-Meteo indeholder ingen data.")
 
-    # data["hourly"] er en liste som bliver en del af dataframe
+    # en liste som bliver en del af dataframe
     hourly_dataframe = pd.DataFrame(data["hourly"])
     hourly_dataframe = hourly_dataframe.rename(columns={"time": "date"})
     hourly_dataframe["date"] = pd.to_datetime(hourly_dataframe["date"])
