@@ -37,4 +37,8 @@ her vælger vi byen i ui.select, da vi ellers ville skulle havde en knap for hve
 parametrene vælges med ui.toggle fordi vi kan se de fem muligheder på en gang og vi kan skifte med et enkelt klik. dataen viser vi som en linjegraf da det er en tidsserie og en tabel til de præcise tal 
 ui.notify bruges kun til korte bekræftelser mens fejl står som tekst på siden 
 
+refleksion hvad kunne jeg havde gjort anderledes
+
+jeg gentager meget af det samme kode men jeg kunne måske godt havde samlet det til en fælles funktioner hvor det kunne lade sig gøre 
+
 
